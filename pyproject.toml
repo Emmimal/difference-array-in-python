@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "difference-arrays"
+version = "1.0.0"
+description = "Difference arrays in Python: efficient range updates, with tests. Companion code for the EmiTechLogic article."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Emmimal P Alexander" }]
+keywords = ["difference array", "range update", "prefix sum", "data structures", "algorithms", "python"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Education",
+    "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.urls]
+Article = "https://emitechlogic.com/difference-array-in-python/"
+Repository = "https://github.com/Emmimal/difference-array-in-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/difference_arrays"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

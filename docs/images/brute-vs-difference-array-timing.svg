@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1250" viewBox="0 0 2200 1250" font-family="'Segoe UI', Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Brute force vs difference array: measured time</title>
+<desc id="d">Bar chart. Applying 2,000 random range updates to an array of 100,000 elements takes 0.97 seconds with brute force and 0.0039 seconds with a difference array, about 250 times faster.</desc>
+<rect x="4" y="4" width="2192" height="1242" rx="28" fill="#FFFFFF" stroke="#D5DEE9" stroke-width="4"/>
+<text x="60" y="84" font-size="58" fill="#14263D" text-anchor="start" font-weight="700">Brute Force vs Difference Array: Measured Time</text>
+<text x="60" y="146" font-size="38" fill="#2878C8" text-anchor="start" font-weight="700">Same job: apply 2,000 random range updates to an array of 100,000 elements</text>
+<line x1="700.0" y1="210" x2="700.0" y2="640" stroke="#D5DEE9" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="700.0" y="692" font-size="34" fill="#4A5B73" text-anchor="middle" font-weight="700">0</text>
+<line x1="1040.0" y1="210" x2="1040.0" y2="640" stroke="#D5DEE9" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="1040.0" y="692" font-size="34" fill="#4A5B73" text-anchor="middle" font-weight="700">0.25</text>
+<line x1="1380.0" y1="210" x2="1380.0" y2="640" stroke="#D5DEE9" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="1380.0" y="692" font-size="34" fill="#4A5B73" text-anchor="middle" font-weight="700">0.5</text>
+<line x1="1720.0" y1="210" x2="1720.0" y2="640" stroke="#D5DEE9" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="1720.0" y="692" font-size="34" fill="#4A5B73" text-anchor="middle" font-weight="700">0.75</text>
+<line x1="2060.0" y1="210" x2="2060.0" y2="640" stroke="#D5DEE9" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="2060.0" y="692" font-size="34" fill="#4A5B73" text-anchor="middle" font-weight="700">1 s</text>
+<text x="1380" y="758" font-size="38" fill="#4A5B73" text-anchor="middle" font-weight="700">Time in seconds (lower is better)</text>
+<rect x="700" y="260" width="1315.7" height="130" rx="22" fill="#C93A32"/>
+<text x="60" y="322" font-size="42" fill="#14263D" text-anchor="start" font-weight="700">Brute force</text>
+<text x="60" y="366" font-size="32" fill="#4A5B73" text-anchor="start" font-weight="700">update every element</text>
+<text x="1987.7456" y="342" font-size="52" fill="#FFFFFF" text-anchor="end" font-weight="700">0.97 s</text>
+<rect x="700" y="440" width="16.0" height="130" rx="8" fill="#16845A"/>
+<text x="60" y="502" font-size="42" fill="#14263D" text-anchor="start" font-weight="700">Difference array</text>
+<text x="60" y="546" font-size="32" fill="#4A5B73" text-anchor="start" font-weight="700">two cells per update</text>
+<text x="744" y="522" font-size="52" fill="#16845A" text-anchor="start" font-weight="700">0.0039 s</text>
+<rect x="60" y="800" width="2080" height="250" rx="26" fill="#D5F1E3" stroke="#16845A" stroke-width="5"/>
+<text x="110" y="940" font-size="104" fill="#16845A" text-anchor="start" font-weight="700">≈ 250× faster</text>
+<text x="1100" y="868" font-size="44" fill="#14263D" text-anchor="start" font-weight="700">Brute force: O(q · n)</text>
+<text x="1100" y="932" font-size="44" fill="#14263D" text-anchor="start" font-weight="700">Difference array: O(n + q)</text>
+<text x="1100" y="998" font-size="34" fill="#4A5B73" text-anchor="start" font-weight="700">Each update touches two cells, not a whole range.</text>
+<text x="60" y="1130" font-size="34" fill="#4A5B73" text-anchor="start" font-weight="700">Measured with Python 3.14.6, median of 7 runs, on one machine.</text>
+<text x="60" y="1186" font-size="34" fill="#4A5B73" text-anchor="start" font-weight="700">Exact times depend on your computer. The gap grows as n and q grow.</text>
+</svg>
